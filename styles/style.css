@@ -1,0 +1,135 @@
+:root {
+  --fondo: #DAD7CD;      
+  --tarjeta: #ffffff;    
+  --principal: #344E41;  
+  --acento: #588157;     
+  --texto: #22332A;      
+}
+
+body {
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: sans-serif; 
+  margin: 0;
+  line-height: 1.5; 
+}
+
+header {
+  background-color: var(--principal);
+  padding: 15px;
+}
+
+nav, nav ul {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--fondo); 
+}
+
+section {
+  background-color: var(--tarjeta);
+  max-width: 800px;
+  margin: 30px auto; 
+  padding: 20px;
+  border-radius: 8px;
+}
+
+#hero {
+  background-color: var(--principal);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Corregido: Asegura que todos los textos dentro del Hero sean blancos o crema */
+#hero h1 {
+  color: white;
+  margin: 10px 0;
+}
+
+#hero h2 {
+  color: var(--fondo);
+  margin: 10px 0;
+}
+
+#hero p {
+  color: white;
+}
+
+/* Corregido: Cambiado a color blanco para que resalte dentro de la barra verde */
+h2 {
+  color: white; 
+  background-color: var(--principal);
+  padding: 10px;
+  border-radius: 4px;
+  margin-top: 0;
+}
+
+h3 {
+  color: var(--principal);
+}
+
+#skills > div, #projects > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+#skills article, #projects article {
+  background-color: #f8f9fa; 
+  padding: 15px;
+  border-radius: 6px;
+  flex: 1 1 200px;
+}
+
+#projects article img {
+  width: 100%;          
+  height: auto; 
+  max-height: 250px;
+  object-fit: cover; 
+  border-radius: 4px;   
+  margin-bottom: 10px;  
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+input, textarea, button {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid var(--fondo);
+}
+
+button {
+  background-color: var(--principal);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--acento);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--principal);
+}
